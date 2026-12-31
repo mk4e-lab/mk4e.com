@@ -1,0 +1,9 @@
+{
+  "name": "mk4e.com",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "npx --yes serve public"
+  }
+}

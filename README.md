@@ -10,6 +10,7 @@ public/                     site root (deployed assets)
   index.html
   styles.css
   main.js                   slogan table + rotation logic (ES module)
+src/worker.js               worker entry: 301 www.mk4e.com -> mk4e.com, else assets
 tests/                      unit tests (node:test, zero dependencies)
 docs/superpowers/specs/     design docs
 wrangler.jsonc              Cloudflare deployment config
@@ -39,3 +40,4 @@ npm run deploy       # wrangler deploy
   `prefers-reduced-motion: reduce`
 - Follows the system light/dark color scheme
 - Updates `<html lang>` on every rotation
+- `www.mk4e.com` answers with a 301 redirect to `mk4e.com` (path and query kept)

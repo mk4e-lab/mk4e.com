@@ -1,36 +1,41 @@
 # mk4e.com
 
-**Make, for everyone.** — 极简首页，页面正中只展示口号，并在 9 种语言之间轮播。
+**Make, for everyone.** — a minimal homepage that shows nothing but the slogan
+in the center of the page, rotating through 9 languages.
 
-## 结构
+## Layout
 
 ```
-public/            站点根目录（部署目录）
+public/                     site root (deployed assets)
   index.html
   styles.css
-  main.js          口号文案表 + 轮播逻辑（ES module）
-tests/             Node 内置测试运行器的单元测试
-docs/superpowers/specs/  设计文档
+  main.js                   slogan table + rotation logic (ES module)
+tests/                      unit tests (node:test, zero dependencies)
+docs/superpowers/specs/     design docs
+wrangler.jsonc              Cloudflare deployment config
 ```
 
-## 本地开发
+## Development
 
 ```bash
-npm run serve        # 用任意静态服务器预览 http://localhost:3000
-npm test             # 运行单元测试（零依赖，Node 18+）
+npm run serve        # preview on a local static server
+npm test             # run unit tests
+npm run preview      # run with wrangler dev
 ```
 
-## 部署
+## Deployment
 
-托管在 Cloudflare Pages（项目 `mk4e`，生产分支 `main`，自定义域 `mk4e.com`）。
+Hosted on Cloudflare (Pages, now part of Workers) with static assets served
+from `public/`, custom domains `mk4e.com` and `www.mk4e.com`.
 
 ```bash
-wrangler pages deploy public --project-name mk4e --branch main
+npm run deploy       # wrangler deploy
 ```
 
-## 设计要点
+## Notes
 
-- 无框架、无依赖、无构建步骤
-- 每 3.5 秒切换一次，淡入淡出 600ms；`prefers-reduced-motion: reduce` 时直接切换
-- 跟随系统明暗配色
-- 切换时同步更新 `<html lang>`
+- No framework, no dependencies, no build step
+- Rotates every 3.5s with a 600ms cross-fade; instant swap under
+  `prefers-reduced-motion: reduce`
+- Follows the system light/dark color scheme
+- Updates `<html lang>` on every rotation

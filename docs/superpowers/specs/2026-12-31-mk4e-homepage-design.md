@@ -40,7 +40,8 @@ mk4e（Make, for everyone）计划的第一步：一个极简的网站首页，�
 - 可测试性：`nextIndex()`、`startRotation()` 以依赖注入方式接收定时器与 DOM，便于在 Node 下用假时钟测试
 - 测试：`node --test tests/`（使用 Node 内置测试运行器，零依赖）
 - 仓库：GitHub `mk4e-lab/mk4e.com`，`main` 分支
-- 部署：Cloudflare Pages 项目 `mk4e`，生产分支 `main`，自定义域 `mk4e.com`
+- 部署：Cloudflare（Pages 已并入 Workers，静态资源目录 `public/`），`wrangler deploy`，自定义域 `mk4e.com` 与 `www.mk4e.com`
+- 约定：提交消息与代码注释一律使用英文；Spec/Plan 使用中文
 
 ## 非目标
 

@@ -4,6 +4,11 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/",
-    "serve": "npx --yes serve public"
+    "serve": "npx --yes serve public",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
   }
 }

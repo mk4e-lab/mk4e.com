@@ -18,8 +18,9 @@ export function nextIndex(current, length) {
 }
 
 /**
- * 轮播口号。所有外部依赖（定时器、文档）都可注入，方便测试。
- * 返回一个停止函数。
+ * Rotate the slogan on a fixed interval.
+ * Timers and document are injectable so the logic can be tested without a DOM.
+ * Returns a stop function.
  */
 export function startRotation({
   el,

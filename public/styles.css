@@ -28,35 +28,8 @@ body {
   place-items: center;
   padding: 1.5rem;
   font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
-    "Microsoft YaHei", "Noto Sans", Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Pick locale-appropriate CJK fonts: the same fullwidth comma renders
-   bottom-left in Simplified Chinese fonts and centered in Traditional ones. */
-html:lang(zh-Hans) body {
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
-    "Microsoft YaHei", "Noto Sans SC", Helvetica, Arial, sans-serif;
-}
-
-html:lang(zh-Hant) body {
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Hiragino Sans CNS",
-    "Microsoft JhengHei", "Noto Sans TC", Helvetica, Arial, sans-serif;
-}
-
-html:lang(ja) body {
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic",
-    "Noto Sans JP", Helvetica, Arial, sans-serif;
-}
-
-html:lang(ko) body {
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo",
-    "Malgun Gothic", "Noto Sans KR", Helvetica, Arial, sans-serif;
+    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
 }
 
 .slogan {
